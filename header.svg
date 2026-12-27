@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="title">
+  <title id="title">dunnogg · Backend Developer</title>
+  <defs>
+    <radialGradient id="sky" cx="77%" cy="95%" r="68%" gradientTransform="translate(0 -1.42) scale(1 2.5)">
+      <stop stop-color="#ff9eab"/>
+      <stop offset=".33" stop-color="#a956be"/>
+      <stop offset=".68" stop-color="#47286f"/>
+      <stop offset="1" stop-color="#16122f"/>
+    </radialGradient>
+    <linearGradient id="moon" x2="0" y2="1">
+      <stop stop-color="#fff4dc"/>
+      <stop offset="1" stop-color="#ffb5c9"/>
+    </linearGradient>
+    <path id="star" d="M-6 0H-2V-2H0V-6H2V-2H4V0H8V2H4V4H2V8H0V4H-2V2H-6Z"/>
+    <pattern id="windows" width="18" height="24" patternUnits="userSpaceOnUse">
+      <path fill="#ae6fce" d="M0 1h4v6H0zM9 13h4v6H9z"/>
+      <path fill="#ffbeab" d="M9 1h4v6H9z"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="222" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="222" fill="url(#sky)"/>
+    <circle cx="776" cy="110" r="94" fill="#ffbbc9" opacity=".14"/>
+    <circle cx="776" cy="110" r="80" fill="url(#moon)"/>
+    <g fill="#ffebd8">
+      <use xlink:href="#star" x="470" y="76"/>
+      <use xlink:href="#star" x="608" y="32"/>
+      <use xlink:href="#star" x="900" y="63"/>
+      <path d="M435 144h3v3h-3zM535 100h3v3h-3zM557 54h4v4h-4zM676 83h3v3h-3zM830 19h3v3h-3zM945 24h3v3h-3zM966 94h4v4h-4zM648 108h4v4h-4zM393 33h3v3h-3z"/>
+    </g>
+    <path fill="#f9a6d8" opacity=".6" d="M545 137h75v-5h21v-5h54v5h42v5H545zm265-43h34v-5h25v5h58v4H810z"/>
+    <path fill="#582e78" d="M440 222v-26h34v-16h16v-23h30v24h19v-32h39v18h21v-9h28v-15h21v14h16v-30h26v16h14v-21h19v55h88v-29h23v-14h18v5h13v-32h33v37h22v-11h28v38h52v51Z"/>
+    <path fill="#2e2057" d="M478 222v-30h40v-19h27v21h11v-70h7v-10h9V78h3v36h8v10h7v55h18v-10h39v53zm367 0v-66h36v-29h25v48h19v-64h15V71h3v40h17v49h40v62Z"/>
+    <path fill="url(#windows)" d="M563 133h21v44h-21zm49 48h29v30h-29zm278-48h12v40h-12zm42-16h21v53h-21z"/>
+    <g fill="#15122f">
+      <path d="M0 207h435v-8h37v12h74v-23h52v16h42v-15h29v-12h201v14h29v11h24v-22h47v-14h30v56H0Z"/>
+      <path d="M720 179v-13h12v-11h13v-8h12v-10h-9v-8h-6v-24h-9v-7h13V67h-5v-7h60v7h-5v31h15v7h-12v18h-5v9h-8v14h12v7h12v10h9v16Z"/>
+      <path d="M724 167h-11v-8h-6v-21h-7v-6h-10v6h-6v-13h5v-5h15v5h9v8h5v19h10v7h7v11h-11Z"/>
+    </g>
+    <path fill="#cc69cf" d="M746 88h50v10h-50zM736 163h10v-9h12v-6h-14v6h-8z"/>
+    <path fill="#ffcaad" d="M778 118h7v5h-7zm14 0h6v5h-6zM780 90h8v6h-8z"/>
+    <g font-family="Consolas, 'Liberation Mono', monospace">
+      <text x="50" y="119" fill="#fff7ff" font-weight="bold" font-size="88" letter-spacing="-5">dunnogg<tspan fill="#eb8bd3">.</tspan></text>
+      <text x="55" y="169" fill="#e4bef5" font-size="22" letter-spacing="4">BACKEND DEVELOPER</text>
+    </g>
+  </g>
+</svg>
