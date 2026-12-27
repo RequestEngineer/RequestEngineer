@@ -1,19 +1,29 @@
 ![dunnogg · Backend Developer](./header.svg)
 
-**Привет, я Андрей.** Пишу бэкенд на **TypeScript и NestJS**. Люблю задачи, где из десятков обсуждений нужно собрать один понятный выпуск, а из потока рекламных событий — статистику по площадкам.
+**Hi, I'm Andrey.** I build backend services in TypeScript and NestJS. I like working on the parts of a system where timing matters. What happens if two requests try to spend the same balance? What if a stream ends before the provider reports the final cost?
 
-Для фоновых задач использую Redis и BullMQ. Когда проекту нужен интерфейс, делаю его на React или Vue.
+### [AI Gateway](https://github.com/dunnogg/ai-gateway)
 
-### [Butcher Hero Digest](https://github.com/dunnogg/butcher-hero-digest)
+One API for text and media models. The gateway reserves funds in PostgreSQL before calling a provider. When a stream ends without a final usage report, the charge stays open for review. I built a React dashboard to inspect those requests and manage customer keys.
 
-На что потратить первые гемы в игре? В одном из выпусков мой сервис собрал советы игроков с Reddit и показал, где мнения разошлись. Дайджест выходит на русском, а к каждой теме есть ссылки на первоисточники.
+[Explore the ledger](https://github.com/dunnogg/ai-gateway/blob/main/apps/api/src/core/ledger.service.ts) · [Read the concurrency tests](https://github.com/dunnogg/ai-gateway/blob/main/tests/integration/accounts.test.ts)
 
-[Читать выпуск](https://github.com/dunnogg/butcher-hero-digest/blob/main/examples/2026-12-10.md) · [Как устроен сервис](https://github.com/dunnogg/butcher-hero-digest/blob/main/ARCHITECTURE.md) · [Запустить демо без ключей](https://github.com/dunnogg/butcher-hero-digest#запуск-демо)
+### Selected projects
 
-### Другие проекты
-
-| Проект | Что внутри |
+| Project | What I built |
 | --- | --- |
-| [Telegram Ads](https://github.com/dunnogg/tg-ads-backend) | Пакетная обработка событий и статистика по объявлениям и площадкам. |
-| [amoCRM Lead Manager](https://github.com/dunnogg/amocrm-lead-manager) | Создание и просмотр сделок в amoCRM через интерфейс на Vue 3. |
-| [Short URL](https://github.com/dunnogg/shortUrlApi) | Короткие ссылки с собственным адресом, сроком действия и счётчиком переходов. |
+| [MiniAds](https://github.com/dunnogg/tg-ads-backend) | A video analytics API that batches playback events with Redis and BullMQ and records views in ClickHouse. |
+| [Butcher Hero Digest](https://github.com/dunnogg/butcher-hero-digest) | A daily roundup of game discussions with links to the original comments. [Read a sample in Russian](https://github.com/dunnogg/butcher-hero-digest/blob/main/examples/2026-12-10.md). |
+| [amoCRM Lead Manager](https://github.com/dunnogg/amocrm-lead-manager) | A Vue interface for creating and browsing deals through a NestJS API. |
+| [Short URL](https://github.com/dunnogg/shortUrlApi) | A link shortener with custom aliases, expiration dates and click counts. |
+
+### [Interactive timeline](https://github.com/dunnogg/historycomponent)
+
+One of my favorite frontend projects. Picking a period rotates the dial, animates both years and switches the event carousel. The tricky part was keeping all three in sync when someone clicks through several periods quickly.
+
+<details>
+<summary>Preview the timeline · React, GSAP and Swiper</summary>
+
+![A circular timeline showing 1990 to 2000 with a carousel of events below](./history.png)
+
+</details>
