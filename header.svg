@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="title">
-  <title id="title">dunnogg · Backend Developer</title>
+  <title id="title">RequestEngineer · Backend Developer</title>
   <defs>
     <radialGradient id="sky" cx="77%" cy="95%" r="68%" gradientTransform="translate(0 -1.42) scale(1 2.5)">
       <stop stop-color="#ff9eab"/>
@@ -23,10 +23,10 @@
     <circle cx="776" cy="110" r="94" fill="#ffbbc9" opacity=".14"/>
     <circle cx="776" cy="110" r="80" fill="url(#moon)"/>
     <g fill="#ffebd8">
-      <use xlink:href="#star" x="470" y="76"/>
+      <use xlink:href="#star" x="470" y="52"/>
       <use xlink:href="#star" x="608" y="32"/>
       <use xlink:href="#star" x="900" y="63"/>
-      <path d="M435 144h3v3h-3zM535 100h3v3h-3zM557 54h4v4h-4zM676 83h3v3h-3zM830 19h3v3h-3zM945 24h3v3h-3zM966 94h4v4h-4zM648 108h4v4h-4zM393 33h3v3h-3z"/>
+      <path d="M435 144h3v3h-3zM535 68h3v3h-3zM557 54h4v4h-4zM676 83h3v3h-3zM830 19h3v3h-3zM945 24h3v3h-3zM966 94h4v4h-4zM648 108h4v4h-4zM393 33h3v3h-3z"/>
     </g>
     <path fill="#f9a6d8" opacity=".6" d="M545 137h75v-5h21v-5h54v5h42v5H545zm265-43h34v-5h25v5h58v4H810z"/>
     <path fill="#582e78" d="M440 222v-26h34v-16h16v-23h30v24h19v-32h39v18h21v-9h28v-15h21v14h16v-30h26v16h14v-21h19v55h88v-29h23v-14h18v5h13v-32h33v37h22v-11h28v38h52v51Z"/>
@@ -40,7 +40,7 @@
     <path fill="#cc69cf" d="M746 88h50v10h-50zM736 163h10v-9h12v-6h-14v6h-8z"/>
     <path fill="#ffcaad" d="M778 118h7v5h-7zm14 0h6v5h-6zM780 90h8v6h-8z"/>
     <g font-family="Consolas, 'Liberation Mono', monospace">
-      <text x="50" y="119" fill="#fff7ff" font-weight="bold" font-size="88" letter-spacing="-5">dunnogg<tspan fill="#eb8bd3">.</tspan></text>
+      <text x="50" y="119" fill="#fff7ff" font-weight="bold" font-size="58" letter-spacing="-3">RequestEngineer<tspan fill="#eb8bd3">.</tspan></text>
       <text x="55" y="169" fill="#e4bef5" font-size="22" letter-spacing="4">BACKEND DEVELOPER</text>
     </g>
   </g>
