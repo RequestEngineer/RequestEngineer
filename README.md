@@ -10,6 +10,12 @@ One API for text and media models. The gateway reserves funds in PostgreSQL befo
 
 [Explore the ledger](https://github.com/RequestEngineer/ai-gateway/blob/main/apps/api/src/core/ledger.service.ts) · [Read the concurrency tests](https://github.com/RequestEngineer/ai-gateway/blob/main/tests/integration/accounts.test.ts)
 
+### [QuantForge](https://github.com/RequestEngineer/QuantForge)
+
+How can every closed trade be profitable while the portfolio loses money? I built a Python simulator to explore that question. It tracks partial fills, fees and open inventory across 81 synthetic scenarios.
+
+[Try the interactive backtest](https://requestengineer.github.io/QuantForge/) · [See how the ledger is tested](https://github.com/RequestEngineer/QuantForge/blob/main/tests/test_scenarios.py)
+
 ### Selected projects
 
 | Project | What I built |
