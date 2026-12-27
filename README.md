@@ -2,6 +2,8 @@
 
 **Hi, I'm Andrey.** I build backend services in TypeScript and NestJS. I like working on the parts of a system where timing matters. What happens if two requests try to spend the same balance? What if a stream ends before the provider reports the final cost?
 
+Message me on Telegram at [@RequestEngineer](https://t.me/RequestEngineer).
+
 ### [AI Gateway](https://github.com/RequestEngineer/ai-gateway)
 
 One API for text and media models. The gateway reserves funds in PostgreSQL before calling a provider. When a stream ends without a final usage report, the charge stays open for review. I built a React dashboard to inspect those requests and manage customer keys.
